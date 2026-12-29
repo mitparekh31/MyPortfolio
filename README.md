@@ -72,8 +72,8 @@ A cloud-native microservices-based order management platform with dedicated Dock
 ## Certifications & Education
 
 ![KodeKloud](https://img.shields.io/badge/KodeKloud%20Engineer-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![MCA](https://img.shields.io/badge/Silver%20Oak%20University-MCA%20(2025--2027)-0EA5E9?style=for-the-badge)
-![BCA](https://img.shields.io/badge/Christ%20College-BCA%20IT%20(2022--2025)-475569?style=for-the-badge)
+![MCA](https://img.shields.io/badge/MCA%20(2025--2027)-0EA5E9?style=for-the-badge)
+![BCA](https://img.shields.io/badge/BCA%20IT%20(2022--2025)-475569?style=for-the-badge)
 
 ---
 
