@@ -15,7 +15,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://myportfolio.meetparekh.workers.dev"
   ),
   title: "Meet Parekh | DevOps Engineer",
   description:
@@ -24,7 +24,22 @@ export const metadata: Metadata = {
     title: "Meet Parekh | DevOps Engineer",
     description:
       "Building automated cloud infrastructure, containerized microservices, and reliable CI/CD delivery pipelines.",
+    url: "https://myportfolio.meetparekh.workers.dev",
     type: "website",
+    images: [
+      {
+        url: "/meet-portrait.jpg",
+        width: 900,
+        height: 1200,
+        alt: "Meet Parekh — DevOps Engineer",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Meet Parekh | DevOps Engineer",
+    description:
+      "Building automated cloud infrastructure, containerized microservices, and reliable CI/CD delivery pipelines.",
     images: ["/meet-portrait.jpg"],
   },
 };
