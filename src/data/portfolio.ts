@@ -108,8 +108,13 @@ export const EDUCATION_AND_CERT = [
   },
   {
     title: "KodeKloud Engineer – Docker",
-    org: "Certification · Containers",
-    period: "Verified",
+    org: "KodeKloud · Containers",
+    period: "Dec 2026",
+  },
+  {
+    title: "Java & Spring Boot Development",
+    org: "Udemy · Backend",
+    period: "Sep 2025",
   },
 ];
 

@@ -72,6 +72,7 @@ A cloud-native microservices-based order management platform with dedicated Dock
 ## Certifications & Education
 
 ![KodeKloud](https://img.shields.io/badge/KodeKloud%20Engineer-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Udemy](https://img.shields.io/badge/Udemy-Java%20%26%20Spring%20Boot-A435F0?style=for-the-badge&logo=udemy&logoColor=white)
 ![MCA](https://img.shields.io/badge/MCA%20(2025--2027)-0EA5E9?style=for-the-badge)
 ![BCA](https://img.shields.io/badge/BCA%20IT%20(2022--2025)-475569?style=for-the-badge)
 
@@ -82,6 +83,7 @@ A cloud-native microservices-based order management platform with dedicated Dock
 I'm looking for a **Junior DevOps Engineer** role and am open to conversations about cloud infrastructure, automation, and backend systems.
 
 <p align="center">
+  <a href="https://myportfolio.meetparekh.workers.dev"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/meet-parekh31"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/mitparekh31"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://x.com/mitparekh42"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
