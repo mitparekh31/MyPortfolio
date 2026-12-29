@@ -17,11 +17,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"
   ),
-  title: "Meet Parekh | Junior DevOps Engineer",
+  title: "Meet Parekh | DevOps Engineer",
   description:
-    "Portfolio of Meet Parekh — Junior DevOps Engineer specializing in AWS, Terraform, Docker, Kubernetes, GitHub Actions, and Java/Spring Boot backend systems.",
+    "Portfolio of Meet Parekh — DevOps Engineer specializing in AWS, Terraform, Docker, Kubernetes, GitHub Actions, and Java/Spring Boot backend systems.",
   openGraph: {
-    title: "Meet Parekh | Junior DevOps Engineer",
+    title: "Meet Parekh | DevOps Engineer",
     description:
       "Building automated cloud infrastructure, containerized microservices, and reliable CI/CD delivery pipelines.",
     type: "website",

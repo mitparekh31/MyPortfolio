@@ -1,11 +1,11 @@
-# Meet Parekh | Junior DevOps Engineer
+# Meet Parekh | DevOps Engineer
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Automated+AWS+Infrastructure;Containerizing+Microservices+with+Docker;Automating+Delivery+with+GitHub+Actions+%26+Jenkins;Java+%26+Spring+Boot+to+Cloud+%26+DevOps" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  Junior DevOps Engineer · AWS · Terraform · Docker · Kubernetes · Java &amp; Spring Boot
+  DevOps Engineer · AWS · Terraform · Docker · Kubernetes · Java &amp; Spring Boot
 </p>
 
 ---
@@ -80,7 +80,7 @@ A cloud-native microservices-based order management platform with dedicated Dock
 
 ## Let's Connect
 
-I'm looking for a **Junior DevOps Engineer** role and am open to conversations about cloud infrastructure, automation, and backend systems.
+I'm looking for a **DevOps Engineer** role and am open to conversations about cloud infrastructure, automation, and backend systems.
 
 <p align="center">
   <a href="https://myportfolio.meetparekh.workers.dev"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio" /></a>

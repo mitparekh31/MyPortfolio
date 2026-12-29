@@ -36,7 +36,7 @@ export function ContactSection() {
             </h2>
             <p className="text-base md:text-xl text-slate-300 font-medium max-w-md">
               I&apos;m open to conversations about cloud infrastructure, platform engineering, and
-              Junior DevOps Engineer opportunities.
+              DevOps Engineer opportunities.
             </p>
             <a
               href={`mailto:${PROFILE.email}`}

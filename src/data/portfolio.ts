@@ -23,7 +23,7 @@ export interface ProjectItem {
 export const PROFILE = {
   brand: "Meet",
   name: "Meet Parekh",
-  role: "Junior DevOps Engineer",
+  role: "DevOps Engineer",
   location: "Ahmedabad, Gujarat, India",
   email: "parekhmeet127@gmail.com",
   phone: "+91 9409758089",
