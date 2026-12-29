@@ -1,74 +1,91 @@
-# Meet Parekh — Junior DevOps Engineer Portfolio
+# Meet Parekh | Junior DevOps Engineer
 
-[![GitHub](https://img.shields.io/badge/GitHub-mitparekh31-181717?style=flat&logo=github)](https://github.com/mitparekh31)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-meet--parekh31-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/meet-parekh31)
-[![X](https://img.shields.io/badge/X-@mitparekh42-000000?style=flat&logo=x)](https://x.com/mitparekh42)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Automated+AWS+Infrastructure;Containerizing+Microservices+with+Docker;Automating+Delivery+with+GitHub+Actions+%26+Jenkins;Java+%26+Spring+Boot+to+Cloud+%26+DevOps" alt="Typing SVG" />
+</p>
 
-Personal portfolio website for **Meet Parekh** — a Java & Spring Boot backend developer transitioning into **Cloud & DevOps Engineering**.
-
----
-
-## 👋 About Me
-
-I'm **Meet Parekh**, based in **Ahmedabad, Gujarat, India**. With hands-on experience building Java and Spring Boot applications at **Niall Services**, I understand how backend systems are built from the inside out—and over the past several months, I have focused on how they are **deployed, automated, and scaled**.
-
-> **What I bring to a DevOps team:** Because of my backend engineering background, I understand the applications running on the infrastructure—not just the scripts around them. I provision modular AWS environments with Terraform, containerize services with Docker, and automate delivery pipelines with GitHub Actions and Jenkins.
+<p align="center">
+  Junior DevOps Engineer · AWS · Terraform · Docker · Kubernetes · Java &amp; Spring Boot
+</p>
 
 ---
 
-## 💼 Experience
+## About Me
+
+I'm **Meet Parekh**, a Java backend developer transitioning into Cloud &amp; DevOps Engineering, based in Ahmedabad, India.
+
+With hands-on experience building Java and Spring Boot applications at **Niall Services**, I understand how backend systems are built from the inside out. Over the past several months, I have focused on how those systems are deployed, automated, and scaled using **AWS, Terraform, Docker, Kubernetes, Jenkins, Ansible, and GitHub Actions**.
+
+Because of my backend background, I understand the applications running on the infrastructure—not just the scripts around them.
+
+---
+
+## Featured Projects
+
+### 1. Cloud-Native Order Management Platform
+
+**Docker · Docker Compose · Microservices · Python · Flask · Nginx · PostgreSQL · Redis · GitHub Actions · AWS ECR · IAM · OIDC · Terraform · Pytest · CI/CD**
+
+A cloud-native microservices-based order management platform with dedicated Docker networking, persistent storage, caching, automated testing, and keyless AWS CI/CD delivery.
+
+**What I implemented:**
+- Architected a 4-service microservices setup (Frontend, Nginx API Gateway, Order Service, Inventory Service) using Docker and Docker Compose
+- Integrated PostgreSQL for persistent order management and Redis for caching with dedicated networks, persistent volumes, health checks, and resource limits
+- Built multi-stage Docker builds and automated testing pipelines with Pytest
+- Automated Docker image versioning and publishing to Docker Hub and Amazon ECR
+- Configured secure, keyless AWS authentication through GitHub Actions OIDC and IAM roles
+
+[View Project →](https://github.com/mitparekh31/cloud-native-order-platform)
+
+---
+
+## Experience
 
 **Java Developer — Niall Services** *(Jan 2026 – Present · Ahmedabad, India)*
-- Built and maintained RESTful APIs using **Java** and **Spring Boot**, integrated with **MySQL**.
-- Designed MySQL database schemas and implemented efficient CRUD operations.
-- Used **Git** and **GitHub** for collaborative development, including branching and pull requests.
-- Applied DevOps workflows including containerization, modular AWS provisioning, and CI/CD automation.
+- Built and maintained RESTful APIs using Java and Spring Boot, integrated with MySQL
+- Designed MySQL database schemas and implemented efficient CRUD operations
+- Used Git and GitHub for collaborative development, including branching and pull requests
+- Wrote clean, modular, maintainable code following OOP principles and collaborated with cross-functional teams
 
 ---
 
-## 🛠️ Tech Stack & Capabilities
+## Tech Stack
 
-- **Cloud & IaC:** AWS (EC2, VPC, IAM, S3, RDS, ECR), Terraform
-- **Containers & Orchestration:** Docker, Docker Compose, Kubernetes (fundamentals)
-- **CI/CD & Configuration:** GitHub Actions (OIDC), Jenkins, Ansible
-- **Systems & Web:** Linux, Nginx, Git, GitHub
-- **Backend & Databases:** Java, Spring Boot, Python, Flask, REST APIs, PostgreSQL, MySQL, MongoDB, Redis, Pytest
-
----
-
-## 🚀 Featured Project
-
-### [Cloud-Native Order Management Platform](https://github.com/mitparekh31/cloud-native-order-platform)
-- Designed and developed a cloud-native microservices platform using **Docker** and **Docker Compose** (Frontend, Nginx API Gateway, Order Service, Inventory Service).
-- Integrated **PostgreSQL** for persistent order storage and **Redis** for caching with dedicated Docker networks, persistent volumes, health checks, and resource limits.
-- Implemented multi-stage Docker builds, automated **Pytest** suites, image versioning & publishing to **Docker Hub** and **AWS ECR**, and keyless AWS authentication via **GitHub Actions OIDC & IAM roles**.
-
----
-
-## 🎓 Education & Certification
-
-- **Master of Computer Applications (MCA)** — Information Technology Project Management · *Silver Oak University* *(Jun 2025 – Jul 2027)*
-- **Bachelor of Computer Applications (BCA)** — Information Technology · *Christ College* *(Jun 2022 – Apr 2025)*
-- **Certification:** KodeKloud Engineer – Docker
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
 ---
 
-## 🖥️ Running This Portfolio Locally
+## Certifications & Education
 
-Built with **Next.js 16**, **Tailwind CSS**, **TypeScript**, and **Lenis**.
-
-```bash
-npm install
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+![KodeKloud](https://img.shields.io/badge/KodeKloud%20Engineer-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![MCA](https://img.shields.io/badge/Silver%20Oak%20University-MCA%20(2025--2027)-0EA5E9?style=for-the-badge)
+![BCA](https://img.shields.io/badge/Christ%20College-BCA%20IT%20(2022--2025)-475569?style=for-the-badge)
 
 ---
 
-## 📬 Contact
+## Let's Connect
 
-- **Email:** [parekhmeet127@gmail.com](mailto:parekhmeet127@gmail.com)
-- **LinkedIn:** [linkedin.com/in/meet-parekh31](https://www.linkedin.com/in/meet-parekh31)
-- **GitHub:** [github.com/mitparekh31](https://github.com/mitparekh31)
-- **X (Twitter):** [@mitparekh42](https://x.com/mitparekh42)
+I'm looking for a **Junior DevOps Engineer** role and am open to conversations about cloud infrastructure, automation, and backend systems.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/meet-parekh31"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/mitparekh31"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://x.com/mitparekh42"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:parekhmeet127@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</p>
+
+> "Understanding the application is the first step to automating its infrastructure." 🚀
