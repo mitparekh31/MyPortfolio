@@ -36,24 +36,24 @@ export function ProjectsSection() {
               <div className="w-full space-y-2.5 font-mono text-[10px] text-slate-300 transition-transform duration-700 group-hover:scale-[1.03]">
                 <div className="flex items-center justify-between gap-2">
                   <span className="rounded bg-sky-400/15 border border-sky-400/30 px-2 py-1 text-sky-300">
-                    Frontend
+                    {project.architecture.topLeft}
                   </span>
                   <span className="text-slate-600">→</span>
                   <span className="rounded bg-emerald-400/10 border border-emerald-400/30 px-2 py-1 text-emerald-300">
-                    Nginx Gateway
+                    {project.architecture.topRight}
                   </span>
                 </div>
                 <div className="grid grid-cols-2 gap-2">
                   <div className="rounded border border-white/10 bg-white/[0.03] px-2 py-1.5 text-center">
-                    Order Service
+                    {project.architecture.boxes[0]}
                   </div>
                   <div className="rounded border border-white/10 bg-white/[0.03] px-2 py-1.5 text-center">
-                    Inventory Service
+                    {project.architecture.boxes[1]}
                   </div>
                 </div>
                 <div className="flex items-center justify-between gap-2 pt-1 border-t border-white/10 text-[9px] text-slate-400">
-                  <span>PostgreSQL · Redis</span>
-                  <span className="text-primary">GH Actions OIDC → ECR</span>
+                  <span>{project.architecture.footerLeft}</span>
+                  <span className="text-primary">{project.architecture.footerRight}</span>
                 </div>
               </div>
 
@@ -82,6 +82,11 @@ export function ProjectsSection() {
                 >
                   {project.title}
                 </a>
+                {project.status && (
+                  <span className="shrink-0 rounded-md border border-primary/25 bg-primary/10 px-2 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-primary">
+                    {project.status}
+                  </span>
+                )}
               </div>
 
               <p className="text-sm text-slate-400 font-medium line-clamp-4 leading-relaxed">

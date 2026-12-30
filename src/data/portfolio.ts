@@ -15,9 +15,17 @@ export interface SkillPillar {
 export interface ProjectItem {
   number: string;
   title: string;
+  status?: string;
   description: string;
   tags: string[];
   githubUrl: string;
+  architecture: {
+    topLeft: string;
+    topRight: string;
+    boxes: [string, string];
+    footerLeft: string;
+    footerRight: string;
+  };
 }
 
 export const PROFILE = {
@@ -30,7 +38,7 @@ export const PROFILE = {
   github: "https://github.com/mitparekh31",
   linkedin: "https://www.linkedin.com/in/meet-parekh31",
   x: "https://x.com/mitparekh42",
-  resumeUrl: "/Meet_Parekh_Resume.pdf",
+  resumeUrl: "/Meet%20Parekh%20%E2%80%93%20DevOps%20Resume.pdf",
   photoUrl: "/meet-portrait.jpg",
 };
 
@@ -220,5 +228,40 @@ export const PROJECTS: ProjectItem[] = [
       "Pytest",
     ],
     githubUrl: "https://github.com/mitparekh31/cloud-native-order-platform",
+    architecture: {
+      topLeft: "Frontend",
+      topRight: "Nginx Gateway",
+      boxes: ["Order Service", "Inventory Service"],
+      footerLeft: "PostgreSQL · Redis",
+      footerRight: "GH Actions OIDC → ECR",
+    },
+  },
+  {
+    number: "02",
+    title: "Terraform AWS Infrastructure Lab",
+    status: "In Progress",
+    description:
+      "Hands-on AWS Infrastructure as Code lab provisioning a custom VPC, public subnet, Internet Gateway, route table, security groups, and Ubuntu EC2 instances via dynamic AMI lookup and TLS key pairs. Automates Nginx setup with EC2 User Data and templatefile(), configures EC2 IAM roles and restricted S3 access, and covers troubleshooting across Terraform, SSH, cloud-init, Nginx, and IAM.",
+    tags: [
+      "Terraform",
+      "AWS",
+      "VPC",
+      "EC2",
+      "IAM",
+      "S3",
+      "SSM",
+      "AWS CLI",
+      "Bash",
+      "Nginx",
+      "Linux",
+    ],
+    githubUrl: "https://github.com/mitparekh31/terraform-aws-infrastructure-lab",
+    architecture: {
+      topLeft: "Terraform IaC",
+      topRight: "AWS VPC · IGW",
+      boxes: ["Ubuntu EC2 + Nginx", "IAM Role · S3"],
+      footerLeft: "User Data · templatefile()",
+      footerRight: "SSM · Security Groups",
+    },
   },
 ];
