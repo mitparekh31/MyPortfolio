@@ -38,7 +38,7 @@ export const PROFILE = {
   github: "https://github.com/mitparekh31",
   linkedin: "https://www.linkedin.com/in/meet-parekh31",
   x: "https://x.com/mitparekh42",
-  resumeUrl: "/Meet%20Parekh%20%E2%80%93%20DevOps%20Resume.pdf",
+  resumeUrl: "/Meet-Parekh-DevOps-Resume.pdf",
   photoUrl: "/meet-portrait.jpg",
 };
 
